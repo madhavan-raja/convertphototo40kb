@@ -26,7 +26,7 @@ export function Header() {
                         </Link>
                     </Button>
                     <Button variant="outline" size="icon" asChild>
-                        <Link href="https://www.github.com/madhavan-raja" target="_blank" className="cursor-pointer">
+                        <Link href="https://www.github.com/meowdhavan" target="_blank" className="cursor-pointer">
                             <Github />
                         </Link>
                     </Button>
